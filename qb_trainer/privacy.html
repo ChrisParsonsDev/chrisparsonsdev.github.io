@@ -68,14 +68,14 @@
 
     <p>QB Trainer is built to teach American football completely privately on your iPhone or iPad. You do not need to create an account, sign in, or share any personal information to use QB Trainer.</p>
 
-    <h2>1. 100% On-Device Ambient Artificial Intelligence</h2>
-    <p>QB Trainer runs exclusively on-device using Apple's Foundation Models framework (Apple Intelligence) and our built-in local tactical football engine. Your interactive briefings, drill answers, play calls, and drive logs are <strong>never sent to external cloud AI servers</strong>.</p>
+    <h2>1. 100% On-Device Artificial Intelligence (Three-Tier Engine)</h2>
+    <p>QB Trainer runs exclusively on-device using Apple's Foundation Models framework (Tier 1 Foundation) and optional Google Gemma 4 E2B / E4B models via LiteRT-LM on your device's Metal GPU (Tier 2 College &amp; Tier 3 Pro), alongside our built-in deterministic tactical engine. Optional Gemma 4 model weights download once over Wi-Fi from Hugging Face's public Apache 2.0 LiteRT CDN and run strictly offline afterward. Your interactive briefings, play calls, custom plays, and drive logs are <strong>never sent to external cloud AI servers</strong>.</p>
 
     <h2>2. Local Progress, Widgets &amp; Context Storage</h2>
-    <p>Your Football IQ score, favorite team color theme, curriculum mastery progress, study notes, drive history, and compacted coaching memory are stored locally on your device using Apple SwiftData (and shared strictly locally via an on-device App Group container to render your Home &amp; Lock Screen Widgets). We cannot view, collect, or sell this data.</p>
+    <p>Your Football IQ score, favorite team color theme, career tier progress, custom plays, study notes, drive history, and compacted coaching memory are stored locally on your device using Apple SwiftData and UserDefaults (shared strictly locally via an on-device App Group container to render your Home &amp; Lock Screen Widgets). We cannot view, collect, or sell this data.</p>
 
-    <h2>3. Social Share Cards &amp; Optional Photo Saving</h2>
-    <p>When you choose to export a QB Scouting Passport, Drive Recap, or Daily Challenge card, the image is rendered locally on your device and handed to the standard iOS Share Sheet — or saved directly to your Photo Library if you tap <strong>Save Card to Photos</strong> (using write-only permission; QB Trainer never reads your photo library).</p>
+    <h2>3. Optional Camera &amp; Photo Library Permissions</h2>
+    <p>If you use the Pro Tier <strong>TV &amp; Whiteboard Vision</strong> scanner, your camera or selected photo is analyzed strictly on-device and discarded immediately after inference — photos are never uploaded or stored externally. When you tap <strong>Save Card to Photos</strong>, QB Trainer uses write-only permission and never reads your photo library.</p>
 
     <h2>4. Analytics, Ads &amp; Third-Party SDKs</h2>
     <p>QB Trainer contains <strong>no third-party analytics SDKs, no advertising networks, no subscriptions, and no cross-app tracking</strong>.</p>
